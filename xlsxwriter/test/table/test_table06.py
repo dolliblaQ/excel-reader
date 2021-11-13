@@ -60,3 +60,5 @@ class TestAssembleTable(unittest.TestCase):
         got = _xml_to_list(fh.getvalue())
 
         self.assertEqual(got, exp)
+
+# updated 2021-11-13T17:12:01
