@@ -71,3 +71,5 @@ class TestCompareXLSXFiles(ExcelComparisonTest):
         workbook.close()
 
         self.assertExcelEqual()
+
+# updated 2023-04-10T07:31:22
