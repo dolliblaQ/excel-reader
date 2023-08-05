@@ -31,3 +31,5 @@ class TestAddTable(unittest.TestCase):
         self.assertRaises(DuplicateTableName, workbook._prepare_tables)
 
         workbook.fileclosed = True
+
+# updated 2023-08-05T10:07:38
